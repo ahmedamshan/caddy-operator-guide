@@ -1,0 +1,20 @@
+extends: substitution
+message: "Use '%s' instead of '%s'."
+level: error
+ignorecase: true
+swap:
+  a number of: several
+  allows you to: lets you
+  blacklist: blocklist
+  Caddy file: Caddyfile
+  click on: select
+  execute: run
+  filename: file name
+  in order to: to
+  leverage: use
+  prior to: before
+  terminate: stop
+  utilize: use
+  via: through
+  web site: website
+  whitelist: allowlist

@@ -111,6 +111,12 @@ If you see `Caddyfile input is not formatted`, the file still works. To fix the 
 
 ## Step 4: Start Caddy
 
+:::warning
+
+Run `caddy start` only once. On Linux, a second copy can start on the same port without an error. See [The site switches between old and new content](troubleshooting.md#site-switches).
+
+:::
+
 Start Caddy in the background:
 
 ```bash
@@ -124,12 +130,6 @@ Successfully started Caddy (pid=28450) - Caddy is running in the background
 ```
 
 Your `pid` number is different. The warnings that HTTP/2 and HTTP/3 were skipped are expected, because this site doesn't use HTTPS.
-
-:::warning
-
-Run `caddy start` only once. On Linux, a second copy can start on the same port without an error. See [The site switches between old and new content](troubleshooting.md#site-switches).
-
-:::
 
 ## Step 5: Confirm that the site works
 

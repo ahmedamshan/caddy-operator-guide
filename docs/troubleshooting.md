@@ -3,7 +3,9 @@ title: Troubleshooting
 description: Find the cause of common Caddy errors on Linux and fix them.
 ---
 
-Find your symptom in the table, and then follow the link to the fix.
+import FindTheProblem from '@site/src/diagrams/find-the-problem.svg';
+
+Find your symptom in the table, and then follow the link to the fix. If you're not sure where to start, use the [diagram](#find-the-problem).
 
 | What you see | Go to |
 | --- | --- |
@@ -28,6 +30,14 @@ pgrep -af "caddy run"
 The last command lists each running copy of Caddy. Copies that you started with `caddy start` are also listed as `caddy run`.
 
 In the Caddy log, each line has a `level`. Look for lines with `"level":"error"` first.
+
+## Find the problem {#find-the-problem}
+
+Start at the top, and stop at the first question that you answer with "No."
+
+<div className="diagram" tabIndex={0} role="group" aria-label="Diagram: find the problem">
+  <FindTheProblem role="img" aria-label="Four questions in order. 1: Is Caddy running? If not, start it, and look up any error message in the table. 2: Is only one copy running? If not, stop every copy, and then start one. 3: Does the home page load? If not, check the website folder. 4: Is the content up to date? If not, reload the Caddyfile." />
+</div>
 
 ## Changes don't appear {#changes-dont-appear}
 

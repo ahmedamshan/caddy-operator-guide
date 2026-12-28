@@ -1,0 +1,12 @@
+extends: existence
+message: "Remove '%s'. A task that's easy for you might not be easy for the reader."
+level: error
+ignorecase: true
+tokens:
+  - easily
+  - easy
+  - just
+  - obviously
+  - of course
+  - simple
+  - simply

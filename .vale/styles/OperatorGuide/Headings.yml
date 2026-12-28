@@ -1,0 +1,14 @@
+extends: capitalization
+message: "Use sentence case for the heading '%s'."
+level: error
+scope: heading
+match: $sentence
+indicators:
+  - ":"
+exceptions:
+  - Caddy
+  - Caddyfile
+  - GitHub
+  - Linux
+  - URL
+  - URLs

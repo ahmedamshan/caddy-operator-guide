@@ -1,0 +1,14 @@
+extends: existence
+message: "Speak to the reader as 'you' instead of using '%s'."
+level: error
+ignorecase: false
+tokens:
+  - I
+  - I'm
+  - our
+  - Our
+  - us
+  - we
+  - We
+  - we're
+  - We're

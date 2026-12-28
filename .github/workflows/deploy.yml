@@ -19,6 +19,22 @@ jobs:
       - uses: actions/checkout@v7
       - run: tests/test-docs.sh
 
+  style:
+    name: Check the writing style
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      VALE_VERSION: 3.33.2
+      VALE_SHA256: ef04b950da574cc8eda6bc51293e49efae84026a6a8df7928a7f8ca0333af706
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install Vale
+        run: |
+          curl -sSfLo "$RUNNER_TEMP/vale.tar.gz" "https://github.com/errata-ai/vale/releases/download/v$VALE_VERSION/vale_${VALE_VERSION}_Linux_64-bit.tar.gz"
+          echo "$VALE_SHA256  $RUNNER_TEMP/vale.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/vale.tar.gz" -C "$RUNNER_TEMP" vale
+      - run: $RUNNER_TEMP/vale docs README.md
+
   build:
     name: Build the site and check links
     runs-on: ubuntu-latest
@@ -39,7 +55,7 @@ jobs:
   publish:
     name: Publish to GitHub Pages
     if: github.event_name != 'pull_request'
-    needs: [test-docs, build]
+    needs: [test-docs, style, build]
     runs-on: ubuntu-latest
     permissions:
       pages: write

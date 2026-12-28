@@ -21,3 +21,16 @@
   --ifm-color-primary-lightest: #cae8e1;
   --docusaurus-highlighted-code-line-bg: rgba(124, 201, 182, 0.16);
 }
+
+/* Diagrams use the theme colors. On small screens, they scroll sideways so that the text stays readable. */
+.diagram {
+  margin: 1.5rem 0;
+  overflow-x: auto;
+}
+.diagram svg {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  min-width: 560px;
+  height: auto;
+}

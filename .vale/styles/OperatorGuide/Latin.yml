@@ -1,0 +1,9 @@
+extends: existence
+message: "Use plain English, such as 'for example' or 'that is', instead of '%s'."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\be\.g\.'
+  - '\bi\.e\.'
+  - '\betc\.'

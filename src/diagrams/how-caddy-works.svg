@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="var(--ifm-font-family-base)" font-size="15" fill="var(--ifm-font-color-base)">
+  <defs>
+    <marker id="hcw-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ifm-color-primary)"/></marker>
+  </defs>
+  <rect x="280" y="10" width="210" height="310" rx="10" fill="var(--ifm-color-emphasis-100)" stroke="var(--ifm-color-emphasis-400)" stroke-dasharray="5 4"/>
+  <text x="385" y="36" text-anchor="middle" font-weight="700">Caddy (running)</text>
+  <g fill="var(--ifm-background-surface-color)" stroke="var(--ifm-color-primary)" stroke-width="1.5">
+    <rect x="10" y="54" width="140" height="62" rx="6"/>
+    <rect x="300" y="54" width="170" height="62" rx="6"/>
+    <rect x="300" y="154" width="170" height="44" rx="6"/>
+    <rect x="300" y="238" width="170" height="62" rx="6"/>
+    <rect x="10" y="238" width="140" height="62" rx="6"/>
+    <rect x="580" y="238" width="130" height="62" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="80" y="81" font-weight="600">Caddyfile</text><text x="80" y="102" font-size="13">Your settings</text>
+    <text x="385" y="81" font-weight="600">Admin endpoint</text><text x="385" y="102" font-size="13">localhost:2019</text>
+    <text x="385" y="181" font-weight="600">Settings in memory</text>
+    <text x="385" y="265" font-weight="600">Web server</text><text x="385" y="286" font-size="13">Port 8080</text>
+    <text x="80" y="265" font-weight="600">Visitor</text><text x="80" y="286" font-size="13">Browser or curl</text>
+    <text x="645" y="265" font-weight="600">Website files</text><text x="645" y="286" font-size="13">site folder</text>
+    <text x="224" y="76" font-size="13" font-family="var(--ifm-font-family-monospace)">caddy reload</text>
+    <text x="224" y="250" font-size="13">Request</text><text x="224" y="300" font-size="13">Page</text>
+    <text x="525" y="260" font-size="13">Reads</text>
+  </g>
+  <g fill="none" stroke="var(--ifm-color-primary)" stroke-width="2" marker-end="url(#hcw-arrow)">
+    <path d="M150 85H298"/><path d="M385 116V152"/><path d="M385 198V236"/>
+    <path d="M150 259H298"/><path d="M300 280H152"/><path d="M470 269H578"/>
+  </g>
+</svg>

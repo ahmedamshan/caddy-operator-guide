@@ -22,8 +22,8 @@ const config = {
   onBrokenAnchors: 'throw',
 
   future: {v4: true},
-  // Allow short heading IDs, such as {#start}.
-  markdown: {mdx1Compat: {headingIds: true}},
+  // Allow short heading IDs, such as {#start}, and HTML comments, which turn Vale off and on.
+  markdown: {mdx1Compat: {headingIds: true, comments: true}},
   i18n: {defaultLocale: 'en', locales: ['en']},
 
   presets: [

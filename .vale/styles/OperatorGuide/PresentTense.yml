@@ -1,0 +1,9 @@
+extends: existence
+message: "Use the present tense instead of '%s'."
+level: error
+ignorecase: true
+tokens:
+  - will
+  - won't
+  - you'll
+  - it'll

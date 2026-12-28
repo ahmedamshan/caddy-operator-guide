@@ -1,0 +1,10 @@
+extends: existence
+message: "Name the page instead of using '%s' as link text."
+level: error
+scope: raw
+ignorecase: true
+nonword: true
+tokens:
+  - '\[(?:click )?here\]'
+  - '\[this (?:link|page)\]'
+  - '\[read more\]'

@@ -1,0 +1,7 @@
+extends: existence
+message: "Remove '%s' from instructions."
+level: error
+ignorecase: true
+tokens:
+  - please
+  - kindly

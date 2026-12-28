@@ -111,7 +111,8 @@ run caddy stop; expect_code "Caddy stops" 0
 sleep 1
 caddyfile ./site
 run caddy reload --config Caddyfile
-expect_text "Reload reports connection refused" "dial tcp 127.0.0.1:2019: connect: connection refused"
+# The address is 127.0.0.1 or [::1], depending on the system.
+expect_text "Reload reports connection refused" ":2019: connect: connection refused"
 run caddy stop
 expect_text "Stop reports connection refused" "connect: connection refused"
 mkdir -p nothing && cd nothing || exit 1

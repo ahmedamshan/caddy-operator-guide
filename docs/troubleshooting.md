@@ -114,6 +114,8 @@ listening on :8080: listen tcp :8080: bind: address already in use
 dial tcp 127.0.0.1:2019: connect: connection refused
 ```
 
+On some systems, the address is `[::1]:2019` instead. It means the same thing.
+
 **Cause:** These commands contact the running server at `localhost:2019`, and nothing answered. Usually, Caddy isn't running. You also see this error if you started the server with `caddy file-server`, which turns off the admin endpoint.
 
 **Fix:**
